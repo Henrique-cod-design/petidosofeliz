@@ -9,4 +9,6 @@ Quatro páginas de vendas estáticas, uma para cada produto da loja Kiwify, e um
 - `/primeiros-socorros/` — Guia Completo de Primeiros Socorros Pet (R$ 47)
 - `/pet-idoso/` — Pet Idoso Feliz - O Guia Definitivo (R$ 97)
 
-Cada página aponta para o checkout correspondente da Kiwify e repassa parâmetros de UTM da URL para o checkout.
+Cada página aponta para o checkout correspondente da Kiwify e repassa parâmetros de UTM da URL para o checkout. O índice da raiz também repassa as UTMs para as páginas dos guias.
+
+Links prontos com UTM para cada canal estão em [`utm-links.md`](utm-links.md).

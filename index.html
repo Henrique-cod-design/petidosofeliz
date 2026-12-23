@@ -232,5 +232,19 @@
       </div>
     </footer>
   </div>
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'src', 'sck'];
+        document.querySelectorAll('a.guide').forEach(function (a) {
+          var url = new URL(a.href);
+          keys.forEach(function (k) { if (params.get(k)) url.searchParams.set(k, params.get(k)); });
+          a.href = url.toString();
+        });
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
