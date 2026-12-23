@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia Completo de Primeiros Socorros Pet | Ação rápida e segura em emergências</title>
+  <meta name="description" content="Guia prático de primeiros socorros para cães e gatos: saiba como agir rápido e com segurança em emergências e acidentes domésticos. Inclui e-book completo, kit de emergência e contatos 24h. Acesso imediato por R$ 47.">
+  <meta property="og:title" content="Guia Completo de Primeiros Socorros Pet">
+  <meta property="og:description" content="Ação rápida e segura em emergências com seu pet. E-book completo, kit de emergência e lista de contatos 24h.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/capa.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --paper:#F6FBFA;
+      --white:#FFFFFF;
+      --ink:#082F2D;
+      --muted:#3F5D5B;
+      --teal:#0E4C4C;
+      --teal-deep:#073434;
+      --mint:#DDF2EE;
+      --mint-2:#ECF8F6;
+      --coral:#FF6B5E;
+      --coral-dark:#A1261E;
+      --yellow:#FFD166;
+      --border:#C5E1DD;
+      --font:"Atkinson Hyperlegible", "Segoe UI", Tahoma, sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:var(--font);font-size:19px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:var(--font);font-weight:700;line-height:1.08;letter-spacing:-.015em;color:var(--teal-deep)}
+    h2{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:16px}
+    h3{font-size:1.4rem;line-height:1.2;margin-bottom:10px}
+    p{margin-bottom:1rem}
+    .wrap{width:min(1160px,100% - 44px);margin-inline:auto}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--yellow);color:var(--teal-deep);font-weight:700;padding:12px 18px;border-radius:0 0 12px 0;z-index:999}
+    .skip:focus{left:0}
+    :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 28px;border-radius:14px;border:2px solid transparent;font-family:var(--font);font-size:1.08rem;font-weight:700;text-decoration:none;cursor:pointer;transition:background-color .18s ease,transform .18s ease,box-shadow .18s ease;text-align:center}
+    .btn-primary{background:var(--coral);color:var(--teal-deep);box-shadow:0 4px 0 #C7463C}
+    .btn-primary:hover{background:#FF857A;transform:translateY(-2px);box-shadow:0 6px 0 #C7463C}
+    .btn-primary:active{transform:translateY(2px);box-shadow:0 1px 0 #C7463C}
+    .btn-outline{background:transparent;color:var(--white);border-color:rgba(255,255,255,.6)}
+    .btn-outline:hover{background:rgba(255,255,255,.1);border-color:var(--white)}
+    .icon{width:26px;height:26px;flex:none}
+    /* Alert bar */
+    .alert-bar{background:var(--teal-deep);color:#DDF2EE;font-size:.9rem;line-height:1.4}
+    .alert-bar .wrap{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 0;text-align:center}
+    .alert-bar .icon{width:19px;height:19px;color:var(--yellow)}
+    .alert-bar strong{color:var(--white)}
+    /* Header */
+    .site-header{background:var(--teal)}
+    .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px}
+    .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--white);font-weight:700;font-size:1.26rem;line-height:1.1}
+    .brand-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--coral);color:var(--teal-deep);flex:none}
+    .brand-mark .icon{width:25px;height:25px}
+    .nav{display:flex;align-items:center;gap:26px}
+    .nav a:not(.btn){color:#DDF2EE;text-decoration:none;font-size:.98rem;font-weight:700}
+    .nav a:not(.btn):hover{color:var(--white);text-decoration:underline;text-underline-offset:4px}
+    .header-cta{min-height:46px;padding:9px 20px;font-size:.96rem;border-radius:11px;box-shadow:none}
+    .header-cta:hover{box-shadow:none;transform:none}
+    /* Hero */
+    .hero{background:var(--teal);color:var(--white);padding:26px 0 70px;position:relative;overflow:hidden}
+    .hero::after{content:"";position:absolute;right:-140px;bottom:-260px;width:520px;height:520px;border-radius:50%;border:76px solid rgba(255,107,94,.16);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center;position:relative;z-index:1}
+    .kicker{display:inline-flex;align-items:center;gap:9px;background:rgba(255,107,94,.18);border:1px solid rgba(255,107,94,.55);color:#FFE5E1;font-weight:700;font-size:.95rem;padding:8px 15px;border-radius:10px;margin-bottom:22px}
+    .kicker .icon{width:18px;height:18px;color:var(--coral)}
+    .hero h1{color:var(--white);font-size:clamp(2.5rem,5.1vw,4.1rem);line-height:1.04;margin-bottom:22px}
+    .hero h1 mark{background:transparent;color:var(--yellow);box-shadow:inset 0 -0.18em 0 rgba(255,107,94,.55)}
+    .hero-lead{color:#CDE9E5;font-size:clamp(1.08rem,1.5vw,1.22rem);max-width:58ch;margin-bottom:30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+    .hero-actions .btn-primary{font-size:1.1rem;padding-inline:30px}
+    .hero-trust{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;margin:0;padding:0;color:#DDF2EE;font-size:.96rem;font-weight:700}
+    .hero-trust li{display:flex;align-items:center;gap:8px}
+    .hero-trust .icon{width:18px;height:18px;color:var(--yellow)}
+    .hero-visual{position:relative;justify-self:end;width:min(100%,460px)}
+    .hero-frame{background:var(--mint);border-radius:26px;padding:14px}
+    .hero-frame img{width:100%;border-radius:18px}
+    .badge{position:absolute;left:-18px;bottom:30px;background:var(--white);color:var(--teal-deep);border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:11px;box-shadow:0 14px 34px rgba(4,32,32,.34);max-width:245px}
+    .badge .badge-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:var(--coral);color:var(--teal-deep);flex:none}
+    .badge strong{display:block;font-size:1rem;line-height:1.15}
+    .badge span{display:block;font-size:.84rem;color:var(--muted);line-height:1.25}
+    /* Sections */
+    section{padding:86px 0}
+    .section-head{max-width:740px;margin-bottom:42px}
+    .section-head p{color:var(--muted);font-size:1.1rem;margin-bottom:0}
+    /* Deliverables */
+    .deliverables{background:var(--paper)}
+    .deliver-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .deliver{background:var(--white);border:2px solid var(--teal);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+    .deliver-top{background:var(--mint);padding:26px 26px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .deliver:nth-child(2) .deliver-top{background:var(--yellow)}
+    .deliver:nth-child(3) .deliver-top{background:var(--coral)}
+    .deliver-top h3{margin:0;font-size:1.45rem;line-height:1.12}
+    .deliver-icon{width:50px;height:50px;border-radius:13px;background:var(--teal);color:var(--white);display:grid;place-items:center;flex:none}
+    .deliver:nth-child(2) .deliver-icon{background:var(--teal-deep);color:var(--yellow)}
+    .deliver:nth-child(3) .deliver-icon{background:var(--teal-deep);color:var(--coral)}
+    .deliver-body{padding:22px 26px 26px}
+    .deliver-body p{margin:0;color:var(--muted);font-size:1.02rem;line-height:1.55}
+    /* Why */
+    .why{background:var(--mint-2);border-top:2px solid var(--border);border-bottom:2px solid var(--border)}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+    .why-copy p{color:var(--muted);font-size:1.1rem}
+    .why-copy p:last-child{margin-bottom:0}
+    .why-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+    .why-list li{display:flex;gap:14px;align-items:flex-start;background:var(--white);border-left:6px solid var(--coral);border-radius:0 16px 16px 0;padding:18px 20px;font-weight:700;line-height:1.4}
+    .why-list .icon{width:24px;height:24px;color:var(--teal);margin-top:2px}
+    .why-list li:nth-child(2){border-left-color:var(--yellow)}
+    .why-list li:nth-child(3){border-left-color:var(--teal)}
+    /* Audience strip */
+    .audience{padding:0}
+    .audience-box{background:var(--teal);color:var(--white);border-radius:28px;padding:clamp(30px,5vw,54px);display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+    .audience-icon{width:88px;height:88px;border-radius:22px;background:var(--coral);color:var(--teal-deep);display:grid;place-items:center;flex:none}
+    .audience-icon .icon{width:46px;height:46px}
+    .audience-box h2{color:var(--white);margin-bottom:10px;font-size:clamp(1.8rem,3.2vw,2.6rem)}
+    .audience-box p{color:#CDE9E5;margin:0;font-size:1.08rem;max-width:72ch}
+    /* Offer */
+    .offer{background:var(--paper);padding-top:20px}
+    .offer-card{background:var(--teal-deep);color:var(--white);border-radius:30px;padding:clamp(28px,4.5vw,52px);display:grid;grid-template-columns:1.06fr .94fr;gap:46px;align-items:center}
+    .offer-copy h2{color:var(--white);margin-bottom:12px}
+    .offer-copy>p{color:#CDE9E5;font-size:1.08rem;margin-bottom:24px}
+    .offer-list{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+    .offer-list li{display:flex;gap:11px;align-items:flex-start;color:#F2FBFA;font-weight:700;line-height:1.4}
+    .offer-list .icon{width:22px;height:22px;color:var(--yellow);margin-top:2px}
+    .price-panel{background:var(--paper);color:var(--ink);border-radius:22px;padding:32px 30px 28px}
+    .price-panel .price-label{font-weight:700;color:var(--muted);font-size:.95rem;margin-bottom:2px}
+    .price-line{display:flex;align-items:flex-end;gap:10px;margin-bottom:4px}
+    .price{font-size:clamp(3.4rem,6.6vw,4.6rem);font-weight:700;line-height:.9;color:var(--teal-deep);letter-spacing:-.03em}
+    .price-note{font-weight:700;color:var(--muted);padding-bottom:7px}
+    .price-sub{color:var(--muted);font-size:.95rem;font-weight:700;margin-bottom:22px}
+    .price-panel .btn{width:100%;font-size:1.1rem}
+    .secure-note{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:.9rem;font-weight:700;margin:14px 0 0;text-align:center}
+    .secure-note .icon{width:17px;height:17px}
+    .guarantee{display:flex;gap:12px;align-items:flex-start;margin-top:20px;padding-top:18px;border-top:2px dashed var(--border)}
+    .guarantee .icon{width:36px;height:36px;color:var(--teal);flex:none}
+    .guarantee strong{display:block;font-size:.98rem}
+    .guarantee span{display:block;color:var(--muted);font-size:.9rem;line-height:1.45}
+    /* FAQ */
+    .faq{padding-top:10px}
+    .faq-list{max-width:840px;margin-inline:auto;display:grid;gap:12px}
+    details{background:var(--white);border:2px solid var(--border);border-radius:16px;padding:0 22px}
+    summary{cursor:pointer;list-style:none;font-weight:700;font-size:1.06rem;padding:20px 0;display:flex;justify-content:space-between;gap:18px;align-items:center;color:var(--teal-deep)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";font-size:1.7rem;font-weight:400;line-height:1;color:var(--coral-dark);flex:none}
+    details[open] summary::after{content:"–"}
+    details p{color:var(--muted);margin:0 0 20px;padding-right:24px;font-size:1.01rem}
+    /* Footer */
+    .site-footer{background:var(--teal-deep);color:#C5E1DD;padding:38px 0 34px;font-size:.93rem;line-height:1.55}
+    .footer-grid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+    .site-footer strong{display:block;color:var(--white);font-size:1.12rem;margin-bottom:6px}
+    .site-footer p{margin:0;max-width:68ch}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
+    .footer-links a{color:#C5E1DD;text-decoration:none;font-weight:700}
+    .footer-links a:hover{color:var(--white);text-decoration:underline;text-underline-offset:4px}
+    .mobile-bar{display:none}
+    @media (max-width:980px){
+      .hero-grid{gap:34px}
+      .offer-card,.why-grid{grid-template-columns:1fr}
+      .offer-card{gap:32px}
+    }
+    @media (max-width:860px){
+      .nav a:not(.header-cta){display:none}
+      .hero{padding:18px 0 58px}
+      .hero-grid{grid-template-columns:1fr;gap:42px}
+      .hero-visual{justify-self:center;width:min(100%,430px)}
+      .deliver-grid{grid-template-columns:1fr}
+      .deliver{display:grid;grid-template-columns:1fr}
+      .deliver-top{padding:22px 22px 18px}
+      .deliver-body{padding:18px 22px 24px}
+      .audience-box{grid-template-columns:1fr;gap:20px}
+      .audience-icon{width:68px;height:68px;border-radius:18px}
+      .audience-icon .icon{width:36px;height:36px}
+      section{padding:64px 0}
+    }
+    @media (max-width:620px){
+      body{font-size:17.5px}
+      .wrap{width:min(1160px,100% - 32px)}
+      .alert-bar .wrap{align-items:flex-start;text-align:left;padding:9px 0;font-size:.82rem}
+      .site-header .wrap{min-height:68px}
+      .brand{font-size:1.08rem;gap:9px}
+      .brand-mark{width:38px;height:38px;border-radius:10px}
+      .header-cta{min-height:44px;padding:9px 14px;font-size:.88rem}
+      .hero h1{font-size:clamp(2.35rem,10.5vw,3.1rem)}
+      .hero-actions .btn{width:100%}
+      .badge{left:-4px;bottom:14px;padding:10px 12px;max-width:215px}
+      .badge strong{font-size:.93rem}
+      .badge span{font-size:.78rem}
+      .offer-card{padding:26px 20px}
+      .price-panel{padding:26px 20px 24px}
+      .price{font-size:clamp(2.9rem,13vw,3.8rem);white-space:nowrap}
+      .price-line{gap:8px}
+      .price-note{font-size:.9rem;padding-bottom:4px}
+      .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--white);border-top:2px solid var(--border);padding:10px 14px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -8px 26px rgba(7,52,52,.14)}
+      .mobile-bar .mb-price{line-height:1.1}
+      .mobile-bar .mb-price strong{display:block;font-size:1.4rem;font-weight:700;color:var(--teal-deep)}
+      .mobile-bar .mb-price span{font-size:.78rem;color:var(--muted);font-weight:700}
+      .mobile-bar .btn{min-height:48px;padding:10px 18px;font-size:.97rem;box-shadow:none;border-radius:12px}
+      body{padding-bottom:78px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="alert-bar" role="note">
+    <div class="wrap">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.6 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0Z"/></svg>
+      <span><strong>Em emergências com risco de morte, procure um médico-veterinário imediatamente.</strong> Este guia é material educativo de apoio.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Guia Completo de Primeiros Socorros Pet, ir para o início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </span>
+        <span>Primeiros Socorros Pet</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#conteudo">O que você recebe</a>
+        <a href="#por-que">Por que ter</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="btn btn-primary header-cta" href="https://pay.kiwify.com.br/RuT25V6" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="kicker">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+            Guia prático para cães e gatos
+          </span>
+          <h1 id="hero-title">Quando cada segundo conta, <mark>você sabe o que fazer?</mark></h1>
+          <p class="hero-lead">Um guia prático para agir com rapidez e segurança em emergências e acidentes domésticos com cães e gatos — para você não precisar improvisar no momento mais tenso.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/RuT25V6" target="_blank" rel="noopener" data-checkout>Quero estar preparado</a>
+            <a class="btn btn-outline" href="#conteudo">Ver o que você recebe</a>
+          </div>
+          <ul class="hero-trust" aria-label="Informações importantes">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso imediato</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pagamento único de R$ 47</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Garantia de 7 dias</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/capa.png" width="1080" height="1080" alt="Capa do Guia Completo de Primeiros Socorros Pet, com um cão golden, um gato e uma maleta de primeiros socorros." fetchpriority="high">
+          </div>
+          <div class="badge">
+            <span class="badge-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span><strong>Contatos 24h</strong><span>uma lista pronta para consultar rápido</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deliverables" id="conteudo" aria-labelledby="deliverables-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="deliverables-title">O que você recebe</h2>
+          <p>Material digital em PDF com acesso imediato pela área de membros, para ler e consultar quando precisar.</p>
+        </div>
+        <div class="deliver-grid">
+          <article class="deliver">
+            <div class="deliver-top">
+              <h3>E-book completo</h3>
+              <span class="deliver-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+              </span>
+            </div>
+            <div class="deliver-body">
+              <p>Um guia prático para saber como agir rápido e com segurança em emergências e acidentes domésticos com cães e gatos.</p>
+            </div>
+          </article>
+          <article class="deliver">
+            <div class="deliver-top">
+              <h3>Kit de emergência</h3>
+              <span class="deliver-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="6" rx="2"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 11v4"/><path d="M10 13h4"/></svg>
+              </span>
+            </div>
+            <div class="deliver-body">
+              <p>Um reforço prático para organizar os itens essenciais de primeiros socorros do seu pet, para ter à mão quando precisar.</p>
+            </div>
+          </article>
+          <article class="deliver">
+            <div class="deliver-top">
+              <h3>Contatos 24h</h3>
+              <span class="deliver-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+            </div>
+            <div class="deliver-body">
+              <p>Uma lista de contatos de emergência 24h para facilitar o acesso à ajuda certa sem perder tempo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="por-que" aria-labelledby="why-title">
+      <div class="wrap why-grid">
+        <div class="why-copy">
+          <h2 id="why-title">Não dá para improvisar quando o seu pet precisa de você.</h2>
+          <p>Acidentes domésticos e emergências acontecem sem aviso. Quando a cabeça trava, ter informações claras e organizadas faz diferença na forma como você age.</p>
+          <p>O guia reúne orientações práticas em um único lugar para que você saiba onde consultar e como se preparar antes que algo aconteça.</p>
+        </div>
+        <ul class="why-list">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Saiba como agir rápido e com segurança em emergências e acidentes domésticos.</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tenha um kit de emergência organizado para o seu pet.</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Deixe uma lista de contatos 24h sempre à mão.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="audience" aria-labelledby="audience-title">
+      <div class="wrap">
+        <div class="audience-box">
+          <span class="audience-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+          </span>
+          <div>
+            <h2 id="audience-title">Para quem ama e quer cuidar com mais preparo.</h2>
+            <p>Um material direto para tutores de cães e gatos que querem estar mais preparados para agir com segurança em emergências e acidentes domésticos — sem substituir o atendimento veterinário.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" aria-labelledby="offer-title">
+      <div class="wrap">
+        <div class="offer-card">
+          <div class="offer-copy">
+            <h2 id="offer-title">Tenha o guia por perto antes de precisar.</h2>
+            <p>Um investimento pequeno para uma tranquilidade enorme na hora de cuidar de quem depende de você.</p>
+            <ul class="offer-list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>E-book completo em PDF</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kit de emergência</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lista de contatos de emergência 24h</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso imediato pela área de membros</li>
+            </ul>
+          </div>
+          <div class="price-panel">
+            <div class="price-label">Guia Completo de Primeiros Socorros Pet</div>
+            <div class="price-line">
+              <span class="price">R$ 47</span>
+              <span class="price-note">pagamento único</span>
+            </div>
+            <p class="price-sub">Até 12x no cartão, Pix ou boleto.</p>
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/RuT25V6" target="_blank" rel="noopener" data-checkout>Quero garantir o meu acesso</a>
+            <p class="secure-note">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Pagamento processado com segurança pela Kiwify
+            </p>
+            <div class="guarantee">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span><strong>Garantia de 7 dias.</strong><span>Se o guia não fizer sentido para você, solicite o reembolso dentro do prazo de garantia.</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head" style="text-align:center;margin-inline:auto">
+          <h2 id="faq-title">Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>O guia serve para cães e gatos?</summary>
+            <p>Sim. O conteúdo foi feito para tutores de cães e gatos e aborda como agir com rapidez e segurança em emergências e acidentes domésticos.</p>
+          </details>
+          <details>
+            <summary>O guia substitui um atendimento veterinário?</summary>
+            <p>Não. O material é educativo e serve de apoio para você saber como agir e se preparar. Em uma emergência, procure imediatamente um médico-veterinário.</p>
+          </details>
+          <details>
+            <summary>Como recebo o material?</summary>
+            <p>O conteúdo é digital, em PDF, e fica disponível na área de membros da Kiwify após a confirmação do pagamento. O acesso é imediato.</p>
+          </details>
+          <details>
+            <summary>É pagamento único ou assinatura?</summary>
+            <p>Pagamento único de R$ 47, sem renovação. Você pode pagar com cartão de crédito em até 12x, Pix ou boleto.</p>
+          </details>
+          <details>
+            <summary>E se eu não gostar?</summary>
+            <p>Você tem 7 dias de garantia. Se o material não fizer sentido para você, pode solicitar o reembolso dentro desse prazo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Guia Completo de Primeiros Socorros Pet</strong>
+        <p>Conteúdo digital e educativo para tutores. Não substitui atendimento médico-veterinário. Em caso de emergência, procure um médico-veterinário imediatamente. Pagamento processado pela Kiwify.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#conteudo">O que você recebe</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="https://pay.kiwify.com.br/RuT25V6" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Comprar o guia">
+    <div class="mb-price"><strong>R$ 47</strong><span>pagamento único</span></div>
+    <a class="btn btn-primary" href="https://pay.kiwify.com.br/RuT25V6" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var keys = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','src','sck'];
+        document.querySelectorAll('a[data-checkout]').forEach(function (a) {
+          var url = new URL(a.href);
+          keys.forEach(function (k) { if (params.get(k)) url.searchParams.set(k, params.get(k)); });
+          a.href = url.toString();
+        });
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

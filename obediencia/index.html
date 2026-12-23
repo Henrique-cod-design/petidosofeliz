@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Treinamento de Obediência para Pets Adultos | Guia passo a passo</title>
+  <meta name="description" content="Roteiros passo a passo com reforço positivo para ensinar comandos e corrigir comportamentos indesejados em pets adultos. Planilha de progresso, cartões de comandos e certificado. Acesso imediato por R$ 97.">
+  <meta property="og:title" content="Treinamento de Obediência para Pets Adultos">
+  <meta property="og:description" content="Comandos e bons comportamentos com reforço positivo. Material em PDF com acesso imediato, planilha de progresso, cartões de comandos e certificado.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/capa.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#14265A;
+      --navy-deep:#0C1839;
+      --ink:#172446;
+      --muted:#4A5878;
+      --orange:#F6A21E;
+      --orange-bright:#FFB52E;
+      --orange-dark:#9A4D00;
+      --sky:#E8F0FF;
+      --sky-2:#D6E4FF;
+      --paper:#F7F9FF;
+      --white:#FFFFFF;
+      --border:#D9E2F7;
+      --radius:24px;
+      --shadow:0 24px 60px rgba(12,24,57,.16);
+      --font-display:"Baloo 2", "Trebuchet MS", sans-serif;
+      --font-body:"Nunito Sans", "Segoe UI", sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{
+      margin:0;
+      font-family:var(--font-body);
+      font-size:18px;
+      line-height:1.6;
+      color:var(--ink);
+      background:var(--paper);
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
+    }
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:var(--font-display);line-height:1.08;letter-spacing:-.01em;color:var(--navy-deep)}
+    h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:800;margin-bottom:18px}
+    h3{font-size:1.35rem;font-weight:700;line-height:1.2;margin-bottom:10px}
+    p{margin-bottom:1rem}
+    .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--orange);color:var(--navy-deep);font-weight:800;padding:12px 18px;border-radius:0 0 12px 0;z-index:999}
+    .skip:focus{left:0}
+    :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      min-height:56px;padding:14px 26px;border-radius:16px;border:2px solid transparent;
+      font-family:var(--font-body);font-size:1.05rem;font-weight:800;text-decoration:none;cursor:pointer;
+      transition:transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+      text-align:center;
+    }
+    .btn-primary{background:var(--orange);color:var(--navy-deep);box-shadow:0 5px 0 #B96A00}
+    .btn-primary:hover{background:var(--orange-bright);transform:translateY(-2px);box-shadow:0 7px 0 #B96A00}
+    .btn-primary:active{transform:translateY(2px);box-shadow:0 2px 0 #B96A00}
+    .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45)}
+    .btn-ghost:hover{border-color:var(--white);background:rgba(255,255,255,.1)}
+    .icon{width:26px;height:26px;flex:none}
+    /* Header */
+    .site-header{background:var(--navy);color:var(--white);position:relative;z-index:20}
+    .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+    .brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:800;font-size:1.28rem;text-decoration:none;color:var(--white);letter-spacing:.01em}
+    .brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--orange);color:var(--navy-deep);flex:none}
+    .brand-mark .icon{width:24px;height:24px}
+    .nav{display:flex;align-items:center;gap:26px}
+    .nav a{color:#DCE6FB;text-decoration:none;font-weight:700;font-size:.98rem}
+    .nav a:hover{color:var(--white);text-decoration:underline;text-underline-offset:4px}
+    .header-cta{min-height:46px;padding:10px 20px;font-size:.97rem;border-radius:12px;box-shadow:none}
+    .header-cta:hover{box-shadow:none;transform:none}
+    /* Hero */
+    .hero{background:var(--navy);color:var(--white);border-radius:0 0 44px 44px;position:relative;overflow:hidden;padding:46px 0 78px}
+    .hero::before{content:"";position:absolute;width:560px;height:560px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(246,162,30,.28), rgba(246,162,30,0) 68%);pointer-events:none}
+    .hero::after{content:"";position:absolute;left:-120px;bottom:-180px;width:420px;height:420px;border-radius:50%;border:70px solid rgba(116,152,255,.12);pointer-events:none}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:54px;align-items:center}
+    .kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#EAF1FF;font-weight:700;font-size:.95rem;padding:8px 15px;border-radius:999px;margin-bottom:22px}
+    .hero h1{color:var(--white);font-size:clamp(2.5rem,5vw,4.15rem);font-weight:800;line-height:1.04;margin-bottom:22px;letter-spacing:-.015em}
+    .hero-lead{font-size:clamp(1.08rem,1.6vw,1.24rem);color:#DCE6FB;max-width:58ch;margin-bottom:30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:24px}
+    .hero-actions .btn-primary{font-size:1.1rem;padding-inline:30px}
+    .trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;padding:0;margin:0;list-style:none;color:#DCE6FB;font-size:.96rem;font-weight:600}
+    .trust-row li{display:flex;align-items:center;gap:8px}
+    .trust-row .icon{width:19px;height:19px;color:var(--orange-bright)}
+    .hero-visual{position:relative;justify-self:end;width:min(100%,500px)}
+    .cover-frame{background:var(--white);padding:12px;border-radius:32px;box-shadow:0 30px 70px rgba(4,10,28,.48);transform:rotate(1.6deg)}
+    .cover-frame img{border-radius:22px;width:100%;height:auto}
+    .float-chip{position:absolute;left:-26px;bottom:54px;background:var(--white);color:var(--navy-deep);border-radius:18px;padding:14px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 36px rgba(4,10,28,.3);max-width:260px}
+    .float-chip .chip-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--sky);color:var(--navy);flex:none}
+    .float-chip strong{display:block;font-family:var(--font-display);font-size:1.12rem;line-height:1.1}
+    .float-chip span{display:block;font-size:.86rem;color:var(--muted);line-height:1.3;font-weight:600}
+    /* Sections */
+    section{padding:92px 0}
+    .section-head{max-width:720px;margin-bottom:46px}
+    .section-head p{color:var(--muted);font-size:1.12rem;margin-bottom:0}
+    /* Problem */
+    .problem{background:var(--paper)}
+    .problem-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:start}
+    .problem-copy p{color:var(--muted);font-size:1.12rem}
+    .problem-copy strong{color:var(--ink)}
+    .scene-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .scene{background:var(--white);border:2px solid var(--border);border-radius:20px;padding:22px 22px 20px;display:flex;gap:14px;align-items:flex-start}
+    .scene svg{width:26px;height:26px;color:var(--navy);flex:none;margin-top:2px}
+    .scene p{margin:0;font-weight:600;color:var(--ink);line-height:1.4}
+    .scene p span{display:block;color:var(--muted);font-weight:400;font-size:.95rem;margin-top:4px}
+    /* Deliverables */
+    .deliverables{background:var(--sky);border-radius:44px;margin-inline:16px}
+    .deliverables .wrap{padding-inline:24px}
+    .cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .deliver-card{background:var(--white);border:3px solid var(--navy);border-radius:22px;padding:26px 22px 24px;box-shadow:6px 6px 0 var(--navy);display:flex;flex-direction:column;gap:10px;min-height:230px}
+    .deliver-card:nth-child(2){background:#FFF4DD}
+    .deliver-card:nth-child(4){background:#EDF3FF}
+    .deliver-icon{width:52px;height:52px;border-radius:15px;background:var(--navy);color:var(--orange-bright);display:grid;place-items:center;flex:none;margin-bottom:4px}
+    .deliver-icon .icon{width:27px;height:27px}
+    .deliver-card h3{font-size:1.28rem;margin-bottom:2px;line-height:1.15}
+    .deliver-card p{color:var(--muted);font-size:.99rem;line-height:1.5;margin:0}
+    /* Steps */
+    .steps{background:var(--paper)}
+    .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+    .step{background:var(--white);border-radius:24px;padding:30px 26px 28px;position:relative;border:1px solid var(--border);overflow:hidden}
+    .step-num{font-family:var(--font-display);font-weight:800;font-size:3.6rem;line-height:1;color:var(--orange);display:block;margin-bottom:10px}
+    .step h3{font-size:1.35rem}
+    .step p{color:var(--muted);font-size:1rem;margin:0}
+    .step::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:var(--sky);z-index:0}
+    .step>*{position:relative;z-index:1}
+    /* Audience band */
+    .audience{background:var(--navy);color:var(--white);border-radius:44px;margin-inline:16px}
+    .audience h2{color:var(--white)}
+    .audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .audience p{color:#DCE6FB;margin-bottom:0;font-size:1.1rem}
+    .audience-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+    .audience-list li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:16px 18px;border-radius:16px;color:#F1F5FF;font-weight:600;line-height:1.4}
+    .audience-list .icon{width:22px;height:22px;color:var(--orange-bright);margin-top:2px}
+    /* Offer */
+    .offer{background:var(--paper);padding-top:92px}
+    .offer-card{max-width:940px;margin-inline:auto;background:var(--white);border:3px solid var(--navy);border-radius:32px;box-shadow:10px 10px 0 var(--navy);display:grid;grid-template-columns:1fr 1.08fr;overflow:hidden}
+    .offer-visual{background:var(--sky);padding:36px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px}
+    .offer-visual img{width:min(100%,300px);border-radius:20px;box-shadow:var(--shadow)}
+    .offer-visual p{margin:0;font-weight:700;color:var(--navy);font-size:.98rem;text-align:center}
+    .offer-body{padding:40px 42px}
+    .offer-body .price-line{display:flex;align-items:flex-end;gap:10px;margin:6px 0 4px}
+    .price{font-family:var(--font-display);font-size:clamp(3rem,6vw,4.2rem);font-weight:800;line-height:.95;color:var(--navy-deep);letter-spacing:-.02em}
+    .price-note{font-weight:700;color:var(--muted);padding-bottom:8px}
+    .offer-body .subprice{font-weight:600;color:var(--muted);margin-bottom:20px;font-size:.98rem}
+    .offer-list{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+    .offer-list li{display:flex;gap:10px;align-items:flex-start;font-weight:600;line-height:1.4}
+    .offer-list .icon{width:22px;height:22px;color:#1F7A3D;flex:none;margin-top:2px}
+    .offer-body .btn{width:100%;font-size:1.12rem}
+    .secure-note{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:.9rem;margin:14px 0 0;font-weight:600}
+    .secure-note .icon{width:17px;height:17px}
+    .guarantee{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding-top:20px;border-top:2px dashed var(--border)}
+    .guarantee .icon{width:40px;height:40px;color:var(--navy);flex:none}
+    .guarantee strong{display:block;font-size:1rem;color:var(--ink)}
+    .guarantee span{display:block;font-size:.93rem;color:var(--muted);line-height:1.45}
+    /* FAQ */
+    .faq{background:var(--paper);padding-top:10px}
+    .faq-list{max-width:820px;margin-inline:auto;display:grid;gap:12px}
+    details{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:0 22px}
+    summary{cursor:pointer;list-style:none;font-weight:800;font-size:1.05rem;padding:20px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--ink)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";font-family:var(--font-display);font-size:1.7rem;line-height:1;color:var(--orange-dark);flex:none;transition:transform .2s ease}
+    details[open] summary::after{transform:rotate(45deg)}
+    details p{color:var(--muted);margin:0 0 20px;padding-right:26px;font-size:1rem}
+    /* Footer */
+    .site-footer{background:var(--navy-deep);color:#C9D5F2;padding:38px 0 34px;margin-top:70px;font-size:.92rem}
+    .footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+    .site-footer strong{color:var(--white);font-family:var(--font-display);font-size:1.08rem;display:block}
+    .site-footer p{margin:6px 0 0;max-width:62ch}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap}
+    .footer-links a{color:#C9D5F2;text-decoration:none;font-weight:600}
+    .footer-links a:hover{color:var(--white);text-decoration:underline}
+    /* Mobile sticky CTA */
+    .mobile-bar{display:none}
+    @media (max-width:1020px){
+      .hero-grid{gap:34px}
+      .cards-4{grid-template-columns:repeat(2,1fr)}
+      .deliver-card{min-height:0}
+    }
+    @media (max-width:860px){
+      .nav a:not(.header-cta){display:none}
+      .hero{padding:38px 0 62px}
+      .hero-grid{grid-template-columns:1fr;gap:42px}
+      .hero-visual{justify-self:center;width:min(100%,430px)}
+      .float-chip{left:6px;bottom:26px}
+      .problem-grid,.audience-grid,.offer-card{grid-template-columns:1fr}
+      .offer-visual{padding:28px}
+      .offer-visual img{width:min(100%,250px)}
+      .offer-body{padding:30px 26px 34px}
+      .problem-grid{gap:30px}
+      section{padding:70px 0}
+      .steps-grid{grid-template-columns:1fr}
+      .step{display:grid;grid-template-columns:auto 1fr;gap:0 20px;align-items:start}
+      .step-num{margin:0;grid-row:span 2}
+    }
+    @media (max-width:620px){
+      body{font-size:17px}
+      .wrap{width:min(1160px,100% - 32px)}
+      .site-header .wrap{min-height:68px}
+      .brand{font-size:1.06rem;gap:9px}
+      .brand-mark{width:38px;height:38px;border-radius:12px}
+      .header-cta{padding:9px 14px;font-size:.9rem;min-height:44px}
+      .hero h1{font-size:clamp(2.3rem,10vw,3.1rem)}
+      .hero-actions .btn{width:100%}
+      .cards-4,.scene-list{grid-template-columns:1fr}
+      .deliverables,.audience{border-radius:30px;margin-inline:10px}
+      .deliverables .wrap{padding-inline:16px}
+      .deliver-card{box-shadow:4px 4px 0 var(--navy)}
+      .offer-card{box-shadow:6px 6px 0 var(--navy);border-radius:26px}
+      .step{display:block}
+      .step-num{margin-bottom:8px}
+      .float-chip{left:-4px;bottom:18px;padding:10px 13px;max-width:225px}
+      .float-chip strong{font-size:1rem}
+      .float-chip span{font-size:.8rem}
+      .mobile-bar{
+        display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--white);
+        border-top:2px solid var(--border);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+        align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -8px 30px rgba(12,24,57,.12)
+      }
+      .mobile-bar .mb-price{line-height:1.1}
+      .mobile-bar .mb-price strong{display:block;font-family:var(--font-display);font-size:1.28rem;color:var(--navy-deep)}
+      .mobile-bar .mb-price span{font-size:.78rem;color:var(--muted);font-weight:700}
+      .mobile-bar .btn{min-height:48px;padding:10px 18px;font-size:.98rem;box-shadow:none;border-radius:13px}
+      body{padding-bottom:78px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Treinamento de Obediência para Pets Adultos, ir para o início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="15" r="2"/><circle cx="4" cy="8" r="2"/><circle cx="6" cy="15" r="2"/><path d="M12 12c-2.5 0-4.5 2-4.5 4.5 0 2 1.5 3.5 4.5 3.5s4.5-1.5 4.5-3.5c0-2.5-2-4.5-4.5-4.5Z"/></svg>
+        </span>
+        <span>Guia de Obediência</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#conteudo">O que vem dentro</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="btn btn-primary header-cta" href="https://pay.kiwify.com.br/6RmKZh2" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="kicker">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M12 3v3"/><path d="M18.4 5.6 16.3 7.7"/><path d="M21 12h-3"/><path d="M5.6 5.6 7.7 7.7"/><path d="M3 12h3"/><path d="m9 12 2 2 4-5"/></svg>
+            Treinamento para pets adultos
+          </span>
+          <h1 id="hero-title">Obediência sem gritaria, com um passo a passo que seu pet adulto entende.</h1>
+          <p class="hero-lead">Roteiros práticos com reforço positivo para ensinar comandos e corrigir comportamentos indesejados, respeitando o ritmo e a história do seu companheiro.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/6RmKZh2" target="_blank" rel="noopener" data-checkout>Quero começar hoje</a>
+            <a class="btn btn-ghost" href="#conteudo">Ver o que vem dentro</a>
+          </div>
+          <ul class="trust-row" aria-label="Informações importantes">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso imediato</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pagamento único de R$ 97</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Garantia de 7 dias</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="cover-frame">
+            <img src="assets/capa.png" width="1080" height="1080" alt="Capa do guia Treinamento de Obediência para Pets Adultos, com uma tutora e um cão golden retriever em treinamento com reforço positivo." fetchpriority="high">
+          </div>
+          <div class="float-chip">
+            <span class="chip-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
+            </span>
+            <span>
+              <strong>4 recursos incluídos</strong>
+              <span>Roteiros, planilha, cartões e certificado</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem" aria-labelledby="problem-title">
+      <div class="wrap problem-grid">
+        <div class="problem-copy">
+          <h2 id="problem-title">Seu pet não está te desafiando de propósito.</h2>
+          <p>Muitas vezes falta <strong>método, clareza e constância</strong>. Sem um plano, o treino vira uma sequência de tentativas soltas, e os comportamentos indesejados continuam ganhando espaço.</p>
+          <p>O guia organiza o caminho: o que ensinar, como conduzir cada treino e como acompanhar a evolução com <strong>reforço positivo</strong>.</p>
+        </div>
+        <div class="scene-list" aria-label="Cenas comuns no dia a dia do tutor">
+          <div class="scene">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <p>Você pede, repete, pede de novo<span>e o comando parece não fazer sentido para ele.</span></p>
+          </div>
+          <div class="scene">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><path d="m15 6 6 6-6 6"/><path d="M3 6v12"/></svg>
+            <p>O passeio vira puxão<span>e você termina mais cansado do que ele.</span></p>
+          </div>
+          <div class="scene">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+            <p>As visitas ficam tensas<span>e os latidos viram assunto de toda a família.</span></p>
+          </div>
+          <div class="scene">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <p>A rotina é corrida<span>e falta um passo a passo curto para seguir de verdade.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deliverables" id="conteudo" aria-labelledby="deliverables-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="deliverables-title">O que você recebe</h2>
+          <p>Tudo em formato digital, em PDF, com acesso imediato pela área de membros depois da confirmação do pagamento.</p>
+        </div>
+        <div class="cards-4">
+          <article class="deliver-card">
+            <span class="deliver-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+            </span>
+            <h3>Roteiros passo a passo</h3>
+            <p>Instruções práticas para ensinar comandos e corrigir comportamentos com reforço positivo.</p>
+          </article>
+          <article class="deliver-card">
+            <span class="deliver-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
+            </span>
+            <h3>Planilha de progresso</h3>
+            <p>Registre cada treino e acompanhe a evolução sem depender da memória.</p>
+          </article>
+          <article class="deliver-card">
+            <span class="deliver-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="16" x="2" y="4" rx="2"/><path d="M8 4V2h12a2 2 0 0 1 2 2v12h-2"/><path d="M6 10h4"/><path d="M6 14h4"/></svg>
+            </span>
+            <h3>Cartões de comandos</h3>
+            <p>Consulte o próximo passo na hora do treino, com objetividade.</p>
+          </article>
+          <article class="deliver-card">
+            <span class="deliver-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg>
+            </span>
+            <h3>Certificado de conclusão</h3>
+            <p>Um marco para registrar o fim da jornada de treinamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" id="como-funciona" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="steps-title">Como funciona na prática</h2>
+          <p>Um ciclo simples para sair da tentativa e erro e transformar treino em rotina.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Escolha o foco</h3>
+            <p>Comece por um comando ou comportamento específico, com um roteiro claro do que fazer.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Treine em sessões curtas</h3>
+            <p>Siga as orientações de reforço positivo e mantenha a constância no ritmo da sua rotina.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Registre e ajuste</h3>
+            <p>Use a planilha de progresso e os cartões de comandos para acompanhar cada avanço.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" aria-labelledby="audience-title">
+      <div class="wrap audience-grid">
+        <div>
+          <h2 id="audience-title">Feito para tutores que querem ensinar com clareza.</h2>
+          <p>Sem promessas mágicas e sem métodos punitivos: um caminho estruturado para quem convive com um pet adulto e quer construir uma relação mais tranquila.</p>
+        </div>
+        <ul class="audience-list">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quer ensinar comandos e corrigir comportamentos com reforço positivo.</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Já tentou treinar sem método e precisa de uma sequência organizada.</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tem rotina corrida e prefere instruções diretas, para consultar e colocar em prática.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="offer" aria-labelledby="offer-title">
+      <div class="wrap">
+        <div class="offer-card">
+          <div class="offer-visual">
+            <img src="assets/capa.png" width="1080" height="1080" alt="Capa do guia de treinamento de obediência para pets adultos." loading="lazy">
+            <p>Material digital em PDF<br>para consultar no seu ritmo.</p>
+          </div>
+          <div class="offer-body">
+            <h2 id="offer-title" style="font-size:1.9rem;margin-bottom:4px">Comece hoje o treinamento</h2>
+            <div class="price-line">
+              <span class="price">R$ 97</span>
+              <span class="price-note">pagamento único</span>
+            </div>
+            <p class="subprice">Até 12x no cartão, Pix ou boleto.</p>
+            <ul class="offer-list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Roteiros passo a passo, planilha de progresso, cartões de comandos e certificado de conclusão</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso imediato pela área de membros</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>7 dias de garantia</li>
+            </ul>
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/6RmKZh2" target="_blank" rel="noopener" data-checkout>Quero garantir o meu acesso</a>
+            <p class="secure-note">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Pagamento processado com segurança pela Kiwify
+            </p>
+            <div class="guarantee">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span><strong>Garantia de 7 dias.</strong> Se o material não fizer sentido para você, você pode solicitar o reembolso dentro do prazo de garantia.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head" style="text-align:center;margin-inline:auto">
+          <h2 id="faq-title">Dúvidas frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Para qual tipo de pet o guia foi feito?</summary>
+            <p>O material foi pensado para pets adultos, com roteiros para ensinar comandos e trabalhar comportamentos indesejados usando reforço positivo.</p>
+          </details>
+          <details>
+            <summary>Como recebo o material depois de comprar?</summary>
+            <p>O acesso é liberado pela área de membros da Kiwify logo após a confirmação do pagamento. O conteúdo é digital, em PDF, e pode ser consultado no seu ritmo.</p>
+          </details>
+          <details>
+            <summary>É pagamento único ou assinatura?</summary>
+            <p>Pagamento único de R$ 97, sem renovação. Você pode pagar com cartão de crédito em até 12x, Pix ou boleto.</p>
+          </details>
+          <details>
+            <summary>E se eu não gostar?</summary>
+            <p>Você tem 7 dias de garantia. Se o material não fizer sentido para você, pode solicitar o reembolso dentro desse prazo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Treinamento de Obediência para Pets Adultos</strong>
+        <p>Conteúdo digital para tutores. Resultados variam conforme a constância do treino e as características de cada pet. Pagamento processado pela Kiwify.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#conteudo">O que vem dentro</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="https://pay.kiwify.com.br/6RmKZh2" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Comprar o guia">
+    <div class="mb-price"><strong>R$ 97</strong><span>pagamento único</span></div>
+    <a class="btn btn-primary" href="https://pay.kiwify.com.br/6RmKZh2" target="_blank" rel="noopener" data-checkout>Quero o guia</a>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var keys = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','src','sck'];
+        document.querySelectorAll('a[data-checkout]').forEach(function (a) {
+          var url = new URL(a.href);
+          keys.forEach(function (k) { if (params.get(k)) url.searchParams.set(k, params.get(k)); });
+          a.href = url.toString();
+        });
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
