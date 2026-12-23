@@ -1,6 +1,8 @@
 ﻿# Páginas de vendas — Pet Idoso Feliz
 
-Quatro páginas de vendas estáticas, uma para cada produto da loja Kiwify.
+Quatro páginas de vendas estáticas, uma para cada produto da loja Kiwify, e uma página índice na raiz (`index.html`) com links para todas.
+
+- `/` — índice com os quatro guias
 
 - `/obediencia/` — Treinamento de Obediência para Pets Adultos (R$ 97)
 - `/nutricao/` — Descomplicando a Nutrição Natural Pet (R$ 147)
